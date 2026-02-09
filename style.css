@@ -1,0 +1,99 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Page layout */
+body {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Flexbox container for movie cards */
+#movieContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Movie card */
+.movie-container {
+    background-color: #ffffff;
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Poster image */
+.movie-container img {
+    width: 100%;
+    max-width: 200px;
+    display: block;
+    margin: 0 auto 10px auto;
+    border-radius: 5px;
+}
+
+/* Hover effect */
+.movie-container:hover {
+    transform: scale(1.02);
+}
+
+.movie-container h2 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.movie-container p {
+    margin-bottom: 8px;
+    line-height: 1.4;
+    font-size: 0.95rem;
+}
+
+/* Loading message */
+.loading {
+    text-align: center;
+    font-style: italic;
+    width: 100%;
+}
+
+/* Button styling */
+button {
+    display: block;
+    margin: 20px auto 0 auto;
+    padding: 10px 20px;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .movie-container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
+
